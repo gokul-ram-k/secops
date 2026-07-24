@@ -1,0 +1,95 @@
+# ==========================================
+# 1. Python Environment & Build
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==========================================
+# 2. Virtual Environments
+# ==========================================
+.venv/
+venv/
+ENV/
+env/
+pythonenv*/
+
+# ==========================================
+# 3. Local Databases (POC Specific)
+# ==========================================
+# Exclude the SQLite database file
+*.db
+*.sqlite3
+
+# Exclude the local Qdrant vector storage folder
+qdrant_storage/
+
+# ==========================================
+# 4. AI Models & Large Binaries
+# ==========================================
+# Exclude folders where Hugging Face or llama-cpp downloads models
+models/
+.cache/
+hub/
+transformers_cache/
+
+# ==========================================
+# 5. Environment Variables & Secrets
+# ==========================================
+.env
+.env.local
+.env.*.local
+auth_tokens.json
+secrets.yaml
+
+# ==========================================
+# 6. Logging & Monitoring
+# ==========================================
+*.log
+logs/
+.langchain/
+.langsmith/
+
+# ==========================================
+# 7. IDE & Editor Specific
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.pydevproject
+.settings/
+
+# ==========================================
+# 8. OS Specific
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# 9. Tool Specific (uv / poetry)
+# ==========================================
+# Note: Usually we COMMIT uv.lock/poetry.lock, but we ignore the tool's 
+# internal cache if it exists in the project root.
+.uv/
